@@ -1,0 +1,735 @@
+site,country,lat,lon,years_ago
+Abu Madi I,Egypt,28.55,33.97,11629
+Ujrat el-Mehed 1,Egypt,28.21,34.0,9205
+Qadesh Barnea 3,Egypt,30.65,34.4,8308
+Sang-i-Chakhmak Oues,Iran,35.2943,44.726,8090
+Hajji Firuz,Iran,37.0,45.5,8079
+Asiab,Iran,34.3,47.15,11058
+Ali Kosh,Iran,32.42,47.25,11501
+Sarab,Iran,34.5,47.25,8812
+Ganj Dareh,Iran,38.833,47.833,10057
+Guran,Iran,33.5,48.6667,9368
+Chagha Sefid,Iran,33.6667,49.6333,10991
+Belt Cave,Iran,36.75,53.75,8191
+Hotu,Iran,35.8136,53.8989,10792
+Gürtelhöle III,Iran,36.63,53.57,8066
+Qermez Dere,Iraq,36.3958,41.7936,11012
+Thalathat II,Iraq,36.45,42.63,8302
+Nemrik 9,Iraq,36.72,42.88,11592
+Sotto,Iraq,36.3605,43.1191,8278
+M'lefaat,Iraq,36.3333,43.5,12811
+Sawwan I,Iraq,34.167,43.833,8267
+Shimshara,Iraq,35.4681,44.3922,11582
+Gawra,Iraq,36.7797,44.4478,7824
+Jarmo,Iraq,35.55,44.95,9552
+Yarim Tepe I,Iraq,36.7229,56.8184,7959
+Nizzanim,Israel,31.7167,34.6333,7592
+Uvda Valley,Israel,29.9397,34.9404,7458
+Megadim,Israel,32.7167,34.95,7870
+Samir,Israel,32.8,34.95,7668
+Nahal Issaron,Israel,29.8962,35.0141,7369
+Netiv Hagdud,Israel,32.0,35.42,11497
+Munhata,Israel,32.62,35.5511,8128
+Shaar Hagolan,Israel,32.6833,35.6,8290
+Qanah,Israel,32.1167,35.8833,7860
+Gilgal,Israel,32.1558,34.9528,11377
+Hatoula,Israel,31.7833,35.15,11731
+Jericho,Israel,31.88,35.45,11086
+Gesher,Israel,32.62,35.5511,11507
+Ashkelon,Israel,31.6667,34.533,8851
+Divshon,Israel,30.8333,34.7833,9955
+Iraq el-Barud,Israel,31.6,34.7833,10314
+Reu'el,Israel,31.0,34.8,9734
+Atlit-Yam,Israel,32.75,34.9,8848
+Issaron,Israel,29.9167,34.95,9440
+Betzet 1,Israel,33.0708,35.1361,9302
+Horvat Galil,Israel,33.05,35.25,10533
+Yiftahel,Israel,32.6937,35.3114,9948
+Mezad Mazal,Israel,31.05,35.37,9477
+Hemar,Israel,31.1417,35.3722,9929
+Tel Ali,Israel,31.067,35.5,8830
+Burqu 35,Jordan,30.15,35.2167,9258
+Ayn Abu Nukhayla,Jordan,29.55,35.4,9503
+Beidha,Jordan,30.37,35.43,10178
+Wadi Faynan 16,Jordan,30.6256,35.4453,11851
+Feinan,Jordan,30.67,35.467,7308
+Ba?ja,Jordan,30.3167,35.4833,9050
+Basta,Jordan,30.2333,35.5333,9127
+Dhra,Jordan,31.25,35.567,11535
+Shu'eib,Jordan,31.4631,35.5683,10237
+Tabaqat al-Buma,Jordan,32.5,35.5833,8584
+Ghassul,Jordan,31.8,35.6,7276
+Iraq ed-Dubb,Jordan,31.09,35.64,11428
+Bawwab al-Ghazal,Jordan,31.9667,35.7333,9265
+Sabha,Jordan,32.3833,35.7333,9422
+Ghwair,Jordan,31.1333,35.75,10133
+Rahub,Jordan,32.6167,35.9333,8277
+Ain Ghazal,Jordan,32.0833,36.1,10389
+Dhuweila,Jordan,32.05,36.2333,10031
+Khirbet Hammam,Jordan,32.0833,36.3667,9388
+Jilat 7,Jordan,31.5,36.4167,9385
+Azraq 31,Jordan,31.8333,36.8167,9262
+Byblos,Lebanon,34.1167,35.65,8171
+Labwé,Lebanon,34.1167,35.67,8854
+Ard Tlaili,Lebanon,33.9633,36.1572,7723
+Ras Shamra,Syria,35.5833,35.75,9333
+Ramad,Syria,33.45,36.083,8748
+Aswad,Syria,33.5882,36.3818,11025
+Aray 2,Syria,35.9167,36.4667,9253
+Ghorafie,Syria,35.8333,37.25,9056
+Sinn,Syria,36.2167,37.4,9625
+Halula,Syria,36.4167,38.1667,9699
+Jerf el Ahmar,Syria,36.4,38.2,11405
+Mureybet,Syria,36.05,38.2,11855
+Dja'de,Syria,36.5,38.3,10577
+Abu Hureyra,Syria,35.8667,38.4,10987
+Assouad,Syria,36.95,39.033,9412
+Damishliyah,Syria,36.867,39.05,8782
+El Kowm 2,Syria,38.85,39.1667,8882
+Bouqras,Syria,35.15,40.4333,9394
+Sabi Abyad II,Syria,36.9333,40.5667,9518
+Kashkashok II,Syria,36.6361,40.6639,8744
+Mezraa Teleilat,Turkey,38.4833,37.4167,10511
+Hayaz Höyük,Turkey,37.4,37.95,9292
+Akarcay Tepe,Turkey,36.9167,38.0167,9754
+Kumartepe,Turkey,37.483,38.483,8798
+Gritille,Turkey,37.55,38.567,9636
+Nevali Cori,Turkey,37.5833,38.65,10434
+Cafer Höyük,Turkey,38.46,38.78,10049
+Göbekli,Turkey,37.2167,38.9167,10909
+Cayönü,Turkey,38.23,39.65,12300
+Girikihacian,Turkey,38.25,39.97,7766
+Magzalia,Turkey,36.66,42.5,8878
+Hallan Cemi Tepsi,Turkey,38.31,41.27,12429
+Hassuna,Turkey,36.1,43.2,7877
+Ilipinar,Turkey,40.467,29.3,7995
+Mentese,Turkey,40.267,29.5167,8331
+Hacilar Aceramic,Turkey,37.58,30.08,9805
+Kurucay Höyük,Turkey,37.6167,30.15,8108
+Bademagaci,Turkey,37.4,30.5,8353
+Karain B,Turkey,37.067,30.55,8240
+Höyücek,Turkey,37.45,30.567,8358
+Erbaba,Turkey,37.765,31.683,8565
+Suberde,Turkey,37.34,31.95,9237
+Çatal Höyük,Turkey,37.65,32.8167,9011
+Pinarbasi Site A,Turkey,37.4833,33.0333,10452
+Canhasan III,Turkey,37.5,33.5,9585
+Musular,Turkey,38.34,34.22,9395
+Asikli Höyük,Turkey,38.37,34.25,10047
+Yumuktepe,Turkey,36.783,34.567,8787
+Kaletepe,Turkey,38.28,34.57,10122
+See am Mondsee,Austria,47.82,13.45,5531
+Guttenbrunn,Austria,48.6,15.0833,6759
+Poigen,Austria,48.7,15.5667,6866
+Frauenhofen,Austria,48.67,15.63,7181
+Mold,Austria,48.6333,15.6833,6853
+Pulkau,Austria,48.7,15.86,7099
+Brunn am Gebirge,Austria,48.1,16.28,7637
+Schletz,Austria,48.75,16.47,7073
+Unterpullendorf,Austria,47.5,16.5,7001
+Frankenau,Austria,47.5,16.5,6464
+Neckenmarkt,Austria,47.6,16.55,7104
+Winden am See,Austria,47.95,16.83,6773
+"Blicquy, Couture de la",Belgium,50.58,3.68,7575
+Irchonwelz,Belgium,50.61,3.75,6867
+Wange,Belgium,50.8,5.05,7207
+Darion,Belgium,50.65,5.18,7126
+Omal,Belgium,50.65,5.2,7412
+Waremme,Belgium,50.66,5.2,7189
+Oleye,Belgium,50.68,5.21,7286
+Trou al'Wesse,Belgium,50.46,5.25,6781
+Crisnee,Belgium,50.68,5.4,7226
+Awans,Belgium,50.66,5.45,6943
+Place Saint Lambert,Belgium,50.65,5.56,7366
+Vlijtingen,Belgium,50.8333,5.5833,7044
+Kanne,Belgium,50.8,5.66,7148
+Coron Maton,Belgium,50.55,5.88,7322
+Cuka,Bosnia?,41.27,21.47,8525
+Obre,Bosnia-Herzegovina,44.18,18.1,8059
+Gornja Tuzla,Bosnia-Herzegovina,44.45,18.76,7519
+Gulubnik,Bulgaria,42.4,23.25,7855
+Kremenik 4,Bulgaria,42.29,23.28,7362
+Eleshnitsa 2,Bulgaria,41.85,23.62,7715
+Jasatepe I,Bulgaria,42.15,24.74,6952
+Hotnica,Bulgaria,43.13,25.47,6355
+Azmak,Bulgaria,42.45,25.76,7725
+Karanovo,Bulgaria,42.5,25.93,7465
+Bikovo-Don?ova Mogila,Bulgaria,42.43,26.33,6392
+Poljanica,Bulgaria,43.2,26.67,7274
+Ov?arovo,Bulgaria,43.2,26.75,6727
+Polyanista- Platoto 1,Bulgaria,43.15,26.76,8145
+Goljamo Del?evo,Bulgaria,43.0,27.37,6773
+Grotta Podosojna,Croatia,45.25,14.23,7381
+Bukovnica,Croatia,45.65,16.37,6443
+Vela Spilja cave,Croatia,48.97,16.73,7942
+Pepelane,Croatia,45.73,17.5,6679
+Bapska,Croatia,45.18,19.27,6795
+Zalany,Czech,50.58,13.9,6691
+Bylany,Czech,49.92,15.33,7604
+Nov? Bydzov,Czech,50.2403,15.4908,6015
+Chabarovice,Czech Republic,50.66,13.95,7298
+Mohelnice,Czech Republic,49.78,16.91,7319
+Zopy,Czech Republic,49.33,17.58,7344
+Muldbjerg,Denmark,56.15,8.4833,5684
+Toftum,Denmark,55.17,8.55,5456
+Vroue Hede II,Denmark,56.43,9.05,5747
+Rustrup I,Denmark,56.1167,9.5167,5740
+Bygholm N?rremark,Denmark,55.7,9.58,5461
+Foulum,Denmark,56.5,9.5833,5198
+Dorthealund N,Denmark,55.85,9.6,5213
+Mosegården,Denmark,55.4333,9.9167,5814
+Ringkloster,Denmark,56.0333,9.9333,5816
+Sarup I,Denmark,55.2,10.1,5471
+Jordl?se Mose,Denmark,55.2,10.1667,5748
+Rude,Denmark,56.0,10.2333,5672
+Norsminde,Denmark,56.0167,10.2667,5733
+Barkær,Denmark,56.4,10.7,6060
+Lohals,Denmark,55.1333,10.9167,5293
+T?mmerup mose IV,Denmark,55.68,11.17,5731
+Dragsholm,Denmark,55.48,11.24,5562
+L?jesm?lle skov (Mosen,Denmark,55.55,11.4,5777
+S?rbylille I,Denmark,55.35,11.42,5719
+Ulvemose,Denmark,55.43,11.48,5252
+Lindebjerg,Denmark,55.4,11.5,5765
+Orelund Mose I,Denmark,55.6167,11.5,5600
+Borremose,Denmark,54.7667,11.5167,5164
+Verup Mose II,Denmark,55.57,11.52,5229
+Ulkestrup Lyng,Denmark,55.62,11.53,5588
+Undl?se Mose,Denmark,55.6,11.58,5471
+Præstelyngen,Denmark,55.6,11.5833,5765
+Kongemosen 3 (Kongemos,Denmark,55.55,11.63,6036
+Maglelyng 3,Denmark,55.55,11.6333,5448
+Bodal Mose,Denmark,55.71,11.72,5840
+S?lager,Denmark,55.95,11.9,5337
+Snoldelev Mose,Denmark,55.57,12.13,5273
+Sigersdal Mose,Denmark,55.75,12.25,5435
+Paarup,Denmark,56.0667,12.2833,5695
+Maglemose,Denmark,56.0667,12.29,5489
+Ferle Enge,Denmark,56.0833,12.3667,5719
+Salpetermosen,Denmark,55.6833,12.5333,5735
+Christiansholm Mose,Denmark,55.6667,12.5833,6139
+Värby,Denmark,55.58,13.18,5465
+Ile Carn 2,France,48.57,-4.68,6152
+Roc'h Avel,France,48.58,-4.58,6595
+Le Guerzit,France,48.71,-3.83,6788
+Languidic,France,47.83,-3.16,6112
+Petit Mont,France,47.53,-2.9,6436
+Saint just,France,47.76,-1.95,6564
+Les Gouillauds,France,45.5,-0.6,6790
+La Hoguete,France,49.1,-0.37,6354
+"Les Longrais, Soumont-",France,48.9833,-0.2333,6067
+Kirschnaumen-Evendorff,France,49.4,0.4333,6915
+Roucadour,France,44.83,1.5,6776
+Le Singlier,France,44.68,1.71,7749
+"Menneville, Derrière l",France,50.6833,1.8667,7058
+Sente Saillancourt,France,49.08,2.0,5998
+Le Roc de Dourgne,France,42.61,2.15,7053
+Font Juvenal,France,43.28,2.33,7125
+Grand Louvre,France,48.86,2.33,6406
+Grotte de Gazel,France,43.31,2.41,7297
+Les Dependances de Dig,France,48.16,2.41,6818
+Abri Jean Cros,France,43.08,2.46,7479
+Jean cros,France,43.08,2.47,7497
+Saint Germain des Bois,France,46.91,2.48,7290
+Les Coudoumines,France,42.75,2.56,5813
+Grotte de l'Abeurador,France,43.35,2.7,7147
+Pente de Croupeton,France,48.88,2.71,6733
+Roquemissou,France,44.41,2.73,6580
+Gazel,France,43.25,2.75,7749
+Les longues Raies,France,48.91,2.76,6280
+Le Coq Galleux,France,49.4,2.8,6959
+piece de Pincevent,France,48.36,2.88,6442
+Abri de la Coma,France,42.83,2.91,5921
+Les Obaux,France,49.4,2.96,6708
+Port Leucate,France,42.83,3.0,6726
+Terres de Prepoux,France,48.33,3.06,7586
+Pontcharaud,France,45.78,3.08,7903
+Abri de la Poujade,France,44.11,3.16,7816
+Balloy les Reaudins,France,44.4,3.16,7067
+Les Reaudins,France,48.4,3.16,6593
+Roc Troue,France,43.95,3.18,6645
+Abri des Usclades,France,43.98,3.25,6350
+Passy,France,48.1,3.26,6905
+Source de Reselauze,France,43.51,3.28,7362
+Armeau,France,48.13,3.36,7150
+La Fosse Toumise,France,49.38,3.4,6678
+Le Culot,France,49.38,3.43,6592
+Barbuise-Courtavant,France,48.55,3.5833,6306
+Grotte de l'Abbe Prial,France,43.88,3.73,6947
+Les Fontinettes,France,49.38,3.75,6856
+Chichery,France,48.6833,3.7667,6410
+Cuiry-les-Chaudardes,France,49.38,3.77,6656
+Les Rivaux,France,45.05,3.85,7122
+Grotte de Camprafaud,France,43.43,3.9,7386
+"Berry-au-Bac, Croix-Ma",France,49.4,3.9,6903
+Le Suc,France,44.85,3.92,6838
+Derriere le Village,France,49.41,4.01,6983
+Combe Obscure,France,44.48,4.13,7334
+Les Grands Traquiers,France,49.01,4.26,7071
+Chazelles,France,44.33,4.33,6467
+Baume de Montclus,France,44.26,4.43,7362
+Baume d'Oullins,France,44.31,4.46,7513
+Saint Marcel d'Ardeche,France,44.35,4.46,7231
+Etang David,France,47.38,4.51,6410
+Myard,France,47.38,4.51,5946
+"Vitteaux, Oppidum Myar",France,47.4,4.53,5946
+Norrois,France,48.66,4.55,6880
+La Vesignie,France,44.25,4.61,6607
+Grotte de l'Aigle,France,44.06,4.63,7083
+Baume Bourbon,France,44.9,4.63,6958
+Larzicourt,France,48.63,4.71,6595
+Baratin,France,44.25,4.88,7497
+La Croix Maigret,France,49.4,4.88,6903
+Saint Priest,France,45.7,4.91,6231
+Cavaou,France,43.45,5.0,7460
+Ceron,France,44.0,5.05,6828
+Unang,France,44.05,5.15,6791
+Chateauneuf Les Martig,France,43.38,5.16,7743
+GROTTE DU GARDON,France,45.95,5.33,7258
+Grotte des Teppes,France,46.43,5.33,6171
+Alfort,France,45.68,5.35,6832
+le Moulin,France,44.18,5.5,6650
+La Grande Rivoire,France,45.2,5.63,6837
+Saint Mitre,France,44.88,5.65,7566
+Les Planches,France,46.91,5.76,6296
+Le Baratin,France,44.08,5.88,7477
+Frigouras,France,44.13,5.95,6209
+Chemin de Naviot,France,48.4,6.16,7208
+Le Capitaine,France,43.75,6.17,6911
+Baume de Fontbregoua,France,43.55,6.23,7563
+La Tuilerie,France,47.43,6.45,6792
+Abri des pres Mourey,France,47.05,6.58,6121
+Bavans,France,47.46,6.7,7933
+Montbelliard,France,47.5167,6.8,6100
+Mannlefelsen,France,47.45,7.23,5911
+Oberlag,France,47.45,7.2333,5911
+Ricoh,France,48.06,7.3,7333
+Route de Rouffach,France,48.08,7.33,6977
+Rufacher Huben,France,48.03,7.33,6541
+Caucade,France,43.7,7.35,7656
+Sierentz,France,47.56,7.45,6371
+Abri de Pendimoun,France,44.88,7.48,7502
+Pendimoum,France,43.81,7.5,7303
+Reichstett,France,48.65,7.75,6778
+Grotte Lombard,France,43.68,7.86,7067
+Revellata,France,42.56,8.73,7168
+Renaghju,France,41.51,8.91,7425
+Araguina Sennola,France,41.38,9.16,7527
+Monte Leone,France,41.4,9.16,6654
+Casabianca or Casterra,France,42.08,9.5,7544
+Niedermerz,Germany,50.86,6.33,7141
+Langweiler,Germany,50.81,6.43,7903
+Lamersdorf,Germany,50.8,6.46,7343
+Muddersheim,Germany,50.7,6.55,7243
+Rodingen,Germany,50.96,6.55,7140
+Kaster,Germany,51.0,6.55,6635
+Evendorf,Germany,45.42,6.57,6902
+Frimmersdorf 122,Germany,51.05,6.5833,7126
+Koln-Mengenich,Germany,50.91,7.0,7233
+Heek,Germany,52.1167,7.1,5779
+Gittrup,Germany,52.05,7.65,5676
+Hude 1,Germany,53.16,8.43,6938
+Goddelau,Germany,49.84,8.5,7496
+Usingen,Germany,50.33,8.53,7045
+Friedberg,Germany,50.33,8.75,6999
+Bruchenbrücken,Germany,50.3,8.8,7303
+Flögeln,Germany,53.6667,8.8167,5148
+Rottenburg a. N.,Germany,48.4667,8.9333,7119
+Gerlingen,Germany,48.8,9.07,7256
+Viesenhäuser Hof,Germany,48.5,9.13,7124
+"Gudensberg, Güntersber",Germany,51.18,9.37,7284
+Calden,Germany,51.42,9.4,7664
+Bistoft,Germany,54.7,9.5333,5921
+Felsdach Lauterach,Germany,48.33,9.56,7041
+Lautereck,Germany,48.25,9.5833,7041
+"Einbeck, Kühner Höhe",Germany,51.8167,9.8667,5628
+Odagsen I,Germany,51.7833,9.8833,5211
+Göttingen,Germany,51.53,9.93,7409
+Rosdorf,Germany,51.51,9.93,7287
+Ulm-Eggingen,Germany,48.4,10.0,7408
+Northeim-Imbshausen,Germany,51.7,10.0,7063
+Flintbek,Germany,54.25,10.0667,6066
+Duderstadt,Germany,51.52,10.27,7336
+Wittislingen,Germany,48.62,10.42,6896
+Enkingen,Germany,48.83,10.57,7369
+Klein Denkte,Germany,52.15,10.6,8803
+Kleinsorheim,Germany,48.8,10.62,8566
+Eitzum 2,Germany,52.17,10.82,7273
+Zilgendorf,Germany,50.16,10.96,7142
+Siggeneben-Süd,Germany,54.27,11.05,6487
+Westeregeln,Germany,52.96,11.4,7021
+Eilsleben,Germany,51.48,11.51,7078
+Elbeu,Germany,52.2333,11.6167,6799
+Hienheim,Germany,48.88,11.75,7135
+Irlbach,Germany,49.5667,11.8,6122
+Hallertau,Germany,50.1833,11.9167,6834
+Wahlitz,Germany,51.17,12.08,6058
+Köttichau,Germany,51.1333,12.1333,6921
+Rehmsdorf,Germany,51.0667,12.2167,6762
+Zollchow,Germany,52.53,12.22,7145
+Zwenkau-Harth,Germany,51.22,12.32,7054
+Wang,Germany,47.88,12.6,7082
+Carpin,Germany,53.35,13.25,6350
+Dresden-Nickern,Germany,51.03,13.53,6780
+Steinfurth 2,Germany,48.7,13.72,8072
+Prenzlau,Germany,53.3167,13.8667,6307
+Uhyst,Germany,51.37,14.52,6456
+Port Charlotte,Great Britain,55.73,-6.39,5771
+Rhum (Kinloch),Great Britain,57.04,-6.27,5409
+Newton,Great Britain,55.79,-6.26,5734
+Machrie Moor Site,Great Britain,55.54,-5.32,6295
+Carn Brea,Great Britain,50.22,-5.24,5761
+"Monamore, Arran",Great Britain,55.51,-5.14,5855
+Carreg Coetan,Great Britain,52.02,-4.82,5551
+Port St.Mary Rushen,Great Britain,54.08,-4.75,5741
+Coygan Camp,Great Britain,51.75,-4.48,5759
+"The Ord North, Lairg",Great Britain,58.01,-4.43,5424
+Capel Eithin,Great Britain,53.22,-4.29,6312
+Westward Ho!,Great Britain,51.03,-4.25,6978
+Raigmore,Great Britain,57.48,-4.19,5744
+Pitnacree,Great Britain,56.65,-3.74,5511
+Broken Cave,Great Britain,50.53,-3.69,5769
+Three holes Cave,Great Britain,50.49,-3.68,5767
+Nether Kinneil,Great Britain,56.0,-3.67,5810
+Linlithgow,Great Britain,55.97,-3.6,6052
+Loch Calder  Tulloch o,Great Britain,58.53,-3.6,5734
+Inchtuthil,Great Britain,56.54,-3.44,5891
+"Rotten Bottom, Games H",Great Britain,55.42,-3.36,5784
+Hembury,Great Britain,50.82,-3.27,6023
+Camster Long Cairn,Great Britain,58.38,-3.27,5727
+"Meldon Bridge, near Pe",Great Britain,55.65,-3.26,5430
+Pen-y-Wyrlod,Great Britain,51.97,-3.23,5741
+Barnhouse,Great Britain,59.0,-3.22,5265
+Maes Howe,Great Britain,58.99,-3.18,5827
+Sarn-y-Bryn-Calod,Great Britain,52.64,-3.16,5733
+"Kinloch Farm, Collessi",Great Britain,56.29,-3.16,5456
+Gwernvale,Great Britain,51.87,-3.15,5792
+Great Langdale,Great Britain,54.47,-3.14,5489
+Langdale  Pike of Stic,Great Britain,54.45,-3.12,5348
+"Boghead Mound, Fochabe",Great Britain,57.62,-3.07,6839
+Fochabers  Boghead Mou,Great Britain,57.61,-3.07,5778
+Quanterness,Great Britain,58.99,-3.01,5265
+Knap of Howar,Great Britain,59.35,-2.92,6507
+Chilton 1-2,Great Britain,51.18,-2.88,5470
+"Sweet Track, Shapwick",Great Britain,51.16,-2.83,6023
+Baker Platform,Great Britain,51.18,-2.82,5727
+Shapwick Heath,Great Britain,51.16,-2.81,5201
+Meare Lake Village Wes,Great Britain,51.17,-2.8,6002
+Ashcott Heath,Great Britain,51.16,-2.78,5294
+"Jones's Track, Ashcott",Great Britain,51.14,-2.78,5267
+Beeston Castle,Great Britain,53.13,-2.7,5880
+Midgeholme Moss,Great Britain,54.98,-2.61,6060
+"Dalladies Farm, Fetter",Great Britain,56.79,-2.61,5409
+Maiden Castle,Great Britain,50.7,-2.48,5778
+Balbridie,Great Britain,57.05,-2.44,5877
+"Flagstones House, Dorc",Great Britain,50.71,-2.43,5735
+Bridgemere,Great Britain,51.21,-2.41,5381
+Spong Hill,Great Britain,52.7,-2.36,5754
+Hambledon Hill,Great Britain,50.9,-2.2,5579
+Stepleton,Great Britain,50.88,-2.17,5443
+"Worgret, Wareham",Great Britain,50.7,-2.15,6005
+Peak Camp,Great Britain,51.83,-2.15,5596
+Rocher Moss 2,Great Britain,53.61,-2.03,6626
+Strawberry Hill,Great Britain,51.27,-2.0,7677
+Dorset Cursus (Down Fa,Great Britain,50.93,-2.0,5480
+Chatton Sandyford,Great Britain,55.29,-1.98,5564
+Cherhill,Great Britain,51.42,-1.95,5449
+Lismore Fields,Great Britain,53.26,-1.94,6060
+Easton Down,Great Britain,51.39,-1.91,5458
+Hazleton North,Great Britain,51.87,-1.9,5761
+Windmill Hill,Great Britain,50.92,-1.88,5600
+Millbarrow,Great Britain,51.45,-1.87,5653
+"South Street, Avebury",Great Britain,51.42,-1.87,5471
+Robin Hood's Ball,Great Britain,51.21,-1.86,5460
+West Kennet,Great Britain,51.41,-1.85,5535
+Netheravon Bake,Great Britain,51.22,-1.85,5471
+"Silbury Hill, Avebury",Great Britain,51.41,-1.85,5367
+Winterbourne stoke,Great Britain,51.2,-1.85,5322
+"Normanton Down, Amesbu",Great Britain,51.16,-1.83,5147
+Knap Hill,Great Britain,51.37,-1.82,5428
+Coneybury Henge,Great Britain,51.17,-1.81,5790
+King Barrow Ridge,Great Britain,51.18,-1.81,5140
+Fussell's Lodge,Great Britain,51.08,-1.73,5926
+Scord of Brouster,Great Britain,50.93,-1.66,5790
+"Wayland's Smithy, Ashb",Great Britain,51.56,-1.59,5481
+Ascott-under-Wychwood,Great Britain,51.85,-1.56,5771
+Lambourn,Great Britain,51.5,-1.5,6148
+Shurton Hill,Great Britain,50.92,-1.37,5465
+Winnall Down,Great Britain,51.08,-1.32,5499
+Drayton,Great Britain,51.66,-1.31,5752
+Burntwood Farm (Site R,Great Britain,51.12,-1.29,5456
+Abingdon,Great Britain,51.68,-1.26,5809
+Markland Grips,Great Britain,53.27,-1.24,5471
+Sidlings Copse,Great Britain,51.79,-1.22,6046
+Dorchester Site VIII,Great Britain,51.66,-1.17,5147
+"Corhampton House, Corh",Great Britain,50.98,-1.15,5489
+North Stoke,Great Britain,51.57,-1.13,5422
+Briar Hill,Great Britain,52.22,-0.92,6196
+North Marden,Great Britain,50.94,-0.87,5434
+"Street House Farm, Lof",Great Britain,54.56,-0.83,5819
+Badshot,Great Britain,51.23,-0.79,5521
+Hanging Grimstone,Great Britain,54.04,-0.77,5446
+"Callis Wold, Barrow 27",Great Britain,53.99,-0.73,5685
+"Cannon Hill, Bray",Great Britain,51.5,-0.72,6059
+Long Down,Great Britain,50.88,-0.7,5790
+Eton Wick,Great Britain,51.5,-0.66,5466
+Redlands Farm,Great Britain,52.33,-0.59,5548
+Stanwick South,Great Britain,52.32,-0.59,5512
+Bury Hill,Great Britain,50.92,-0.58,5432
+East Heslerton Wold,Great Britain,54.16,-0.57,5773
+Runnymede,Great Britain,51.43,-0.56,6573
+Misbourne Viaduct,Great Britain,51.58,-0.55,7078
+Aldwincle,Great Britain,52.41,-0.54,5215
+"Seamer Moor, East Ayto",Great Britain,54.26,-0.46,5777
+Blackpatch,Great Britain,50.86,-0.44,5842
+Church Hill,Great Britain,50.87,-0.42,6119
+Kilham,Great Britain,54.09,-0.38,5545
+"Grindale, Barrow 1",Great Britain,54.12,-0.24,5665
+"Boynton, High Easton",Great Britain,54.12,-0.23,5564
+Fengate,Great Britain,52.57,-0.2,5731
+Rectory Farm,Great Britain,52.32,-0.16,5791
+Willerby Wold,Great Britain,54.15,-0.1,5711
+Offham Hill,Great Britain,50.89,-0.02,5697
+Giants' Hills,Great Britain,53.22,0.13,6215
+Combe Hill,Great Britain,50.79,0.21,5259
+Mar Dyke,Great Britain,51.5,0.27,6538
+Wolla Bank,Great Britain,53.25,0.33,5592
+Orsett,Great Britain,50.85,0.34,5457
+"Shippea Hill, Peacocks",Great Britain,52.42,0.41,5719
+Stumble,Great Britain,51.73,0.73,5481
+Devil's Kneading Troug,Great Britain,51.16,0.97,5196
+Eaton Heath,Great Britain,52.6,1.26,5830
+Broome Heath,Great Britain,52.46,1.45,6181
+?karin Samograd Cave,Greece,43.89,16.0,7576
+Sidari,Greece,39.78,19.73,8479
+Velu?ka IV,Greece,40.9,20.35,7734
+Drakaina Cave,Greece,38.15,20.76,7401
+Dispilio,Greece,40.5,21.16,7273
+Kastria,Greece,38.95,22.13,7429
+Nea Nikomedeia,Greece,40.6,22.25,9115
+Achilleion,Greece,39.28,22.38,8518
+Korykisch Cave Level 4,Greece,38.48,22.5,8181
+Elateia,Greece,38.61,22.73,9226
+Sesklo,Greece,39.38,22.81,8566
+Franchthi Cave,Greece,37.43,23.13,8831
+Theopetra Cave,Greece,38.46,23.23,7721
+Ayios Petros,Greece,37.3333,23.5,7328
+Vougliameni Limni,Greece,37.9,23.86,7766
+Tharrounia,Greece,38.5167,23.9833,7142
+Kyklopas Cave,Greece,39.36,24.16,8538
+Sitagroi,Greece,41.15,24.2,7497
+Dikili Tash,Greece,41.0,24.25,7849
+Saliagos,Greece,37.0,25.05,7065
+Proskinites,Greece,40.95,25.46,7313
+Zalavar,Hungary,46.66,17.16,7063
+Gyálarét,Hungary,46.22,20.08,7895
+Katalszeg,Hungary,46.21,20.08,7281
+Sandorresze,Hungary,47.65,20.15,7044
+Oszentivan,Hungary,46.2,20.18,7369
+Tarnabod,Hungary,47.68,20.21,7167
+Vésztö-Magory,Hungary,46.94,20.23,7006
+Desyk-Olajkut,Hungary,46.22,20.25,7453
+Tápe-Lebö 1,Hungary,46.27,20.28,6984
+Hódmezövásárhely-Kotacpart,Hungary,46.41,20.31,7313
+Ostoros,Hungary,48.86,20.43,7063
+Bekesszentandras,Hungary,47.83,20.5,6931
+Kisköre,Hungary,47.5,20.5,6774
+Szarvas,Hungary,47.83,20.58,7509
+Dévavanya-Sártó,Hungary,47.04,20.97,7156
+Basaroga,Hungary,46.25,21.0,7490
+Korlat,Hungary,48.36,21.25,7353
+Tiszavasvari-Keresztfa,Hungary,48.96,21.38,7194
+Berettyóújfalu-Szilhal,Hungary,41.21,21.65,7248
+Endrod,Hungary,47.91,21.83,7765
+Szamossalyi,Hungary,48.88,22.6,7016
+Cashelkeelty I,Ireland,51.72,-9.82,6644
+Ballyglass (Ma.13),Ireland,54.3,-9.4,5417
+Tankardstown,Ireland,52.42,-8.62,5835
+Carrowmore,Ireland,54.27,-8.53,6038
+Shanballyedmond,Ireland,52.69,-8.25,5677
+Ardcrony,Ireland,52.88,-8.15,5408
+"Tully, Aldergrove Airp",Ireland,54.46,-7.82,5735
+Ballynagilly,Ireland,54.71,-6.85,6541
+Carnanbane,Ireland,54.75,-6.82,5787
+Ballintruer More,Ireland,52.99,-6.68,5502
+Newgrange,Ireland,53.71,-6.49,5185
+NeWferry,Ireland,54.81,-6.45,6074
+"Dooey's Cairn, Ballyma",Ireland,55.01,-6.41,5892
+Ballymacdermot,Ireland,54.17,-6.38,7764
+"Mad Man's Window, Glen",Ireland,54.98,-5.93,5843
+Dundrum Nature Reserve,Ireland,54.25,-5.85,5487
+Ferriters Cove,Ireland,52.16,10.5,5957
+"Mont-La-Ville, Mollend",Italy,46.6333,6.4167,6840
+Grotta Arma dello Stef,Italy,44.1,8.01,7504
+Arma di Nasino,Italy,44.1167,8.0333,7344
+Alba,Italy,44.7,8.0333,6877
+Arene Candide,Italy,44.5,8.5,7809
+Arma dello Stefanin,Italy,44.2833,8.5,7504
+Grotta Filiestru,Italy,40.5,8.66,7571
+Pizzo di Bodio,Italy,45.8,8.8333,7221
+Grotta Pollera,Italy,44.4078,8.9309,7787
+Grotta Corbeddu,Italy,40.25,9.48,7555
+"Travo, Case Gazza",Italy,44.8667,9.5333,6999
+Vhò-Campo Ceresole,Italy,45.1333,10.3667,7050
+Muraccio,Italy,44.1333,10.4167,7104
+Chiozza di Scandiano,Italy,44.5963,10.7055,6863
+Fiorano Modenese,Italy,44.5371,10.8167,7447
+Lugo di Grezzana,Italy,45.5198,11.0172,7426
+Savignano sul Panaro,Italy,44.4833,11.0333,6761
+Riparo Gaban,Italy,46.07,11.1,6860
+Romagnano,Italy,46.07,11.13,6908
+Mileto,Italy,43.79,11.21,7071
+Molino Casarotto,Italy,45.46,11.6,7361
+Grotta di Monte Venere,Italy,43.513,11.8278,7695
+Fornace Capuccini di F,Italy,44.2925,11.8763,7244
+Lugo di Romagna,Italy,44.4167,11.9,7510
+La Marmotta,Italy,42.1167,12.2333,7692
+Santa Anna III,Italy,37.9667,12.2667,7631
+Lagnano da Piede,Italy,38.0,12.33,7563
+"San Marco, Gubbio",Italy,43.13,12.4,7347
+Grotta dell'Uzzo,Italy,38.0167,12.4833,8786
+Grotta del Pertusello,Italy,42.7753,12.5499,6160
+Fonte Chiarano,Italy,45.73,12.5838,7239
+Pian di Cereto,Italy,43.8667,12.6333,7547
+Fagnigola,Italy,45.8547,12.6875,7478
+Valer,Italy,45.8831,12.7131,7466
+Grotta del'Orso,Italy,43.98,12.86,6924
+Maddalena di Muccia,Italy,43.06,13.06,7486
+Piancada,Italy,45.7867,13.0847,9042
+Ripabianca di Monterad,Italy,43.71,13.1,7148
+Villagio Leopardi,Italy,42.75,13.267,7461
+"Stretto, Partanna",Italy,38.12,13.36,7511
+Arma dell'Aquila,Italy,42.3667,13.3667,7129
+Grotta Continenza,Italy,41.958,13.5355,7493
+S. Stefano di Ortucchi,Italy,41.95,13.6333,7480
+Grotta del Mitreo,Italy,45.7505,13.675,6566
+Sammardenchia,Italy,45.72,13.76,7479
+Piano Vento,Italy,37.1833,13.7667,7014
+Grotta dell'Edera,Italy,45.6531,13.7764,7416
+Penne,Italy,42.47,13.93,7486
+Fonterossi (Lama dei P,Italy,42.0553,14.2095,7442
+Grotta dei Piccioni,Italy,42.4667,14.2167,7123
+Monte Maulo,Italy,41.57,14.64,7442
+Colle del Fico,Italy,38.1513,14.926,6633
+Fontanarosa Uliveto,Italy,41.0186,15.0211,7387
+Torre Sabea,Italy,40.25,15.1833,7796
+Ripa Tetta,Italy,41.5,15.3333,7723
+"Castelgrande, Bellinzo",Italy,40.7855,15.43,7175
+Villa Communale,Italy,41.45,15.5333,7706
+Masseria Candelaro,Italy,41.4598,15.5428,7520
+Grotta Scaloria,Italy,41.45,15.5667,7578
+Santa Tecchia,Italy,41.5,15.66,7421
+Scaramella,Italy,41.5,15.68,7821
+Coppa Nevigata,Italy,41.5,15.75,7722
+Rendina,Italy,41.0,16.0,7928
+"Mesocco, Tec Nev",Italy,39.9302,16.035,6788
+Defensola,Italy,41.8978,16.156,7815
+Piana di Curingia,Italy,38.82,16.25,7758
+S. Marco,Italy,40.5,16.5,7347
+Acconia,Italy,38.9,16.5833,7571
+Trasano 1,Italy,40.6667,16.6,7809
+Bevilacqua,Italy,38.92,16.61,7346
+Scamuso,Italy,41.1,16.89,8108
+Marcianese,Italy,42.2,16.91,7183
+Praia di Mare,Italy,40.4236,17.2336,8324
+Torre Canne,Italy,40.85,17.4667,7738
+Grotta S. Angelo di Os,Italy,40.7288,17.5774,7807
+Scaloria,Italy,40.55,18.0533,7578
+Grotta di Porto Badisc,Italy,40.08,18.48,6646
+Porto Badisco,Italy,40.0667,18.4833,7332
+Nida,Lithuania,55.3,21.0,5300
+Daktariske,Lithuania,55.77,22.42,6317
+Vilnius,Lithuania,54.68,25.3,5562
+"Wychen, Het Vormer",Netherlands,51.45,5.4667,7101
+SWifterbant,Netherlands,52.57,5.58,6080
+"Harderwijk, Beekhuizer",Netherlands,52.35,5.6333,5165
+Geleen,Netherlands,51.96,5.75,7317
+Elsloo,Netherlands,50.93,5.77,7416
+Sittard,Netherlands,51.0,5.87,7068
+Odoorn,Netherlands,52.85,6.85,5369
+Südensee-Damm,Netherlands,54.83,9.65,5723
+Szczecin-Ustowo,Poland,53.42,14.58,5150
+Stary Zamek,Poland,50.92,16.8,6863
+Niemcza,Poland,50.7167,16.85,7104
+Lupawa,Poland,54.4167,17.4,6918
+Nowy Browiniec,Poland,50.3667,17.8667,7089
+Niedzwiedz,Poland,51.4833,17.8833,5445
+Strachów 2,Poland,53.85,18.1,7088
+Strzelce,Poland,53.31,18.11,7150
+Matwy,Poland,52.7667,18.25,5258
+Gródek Nadbuzny,Poland,53.5167,18.3667,5548
+Brzesc Kujawski,Poland,52.6,18.9,7087
+Skoroszowice,Poland,51.7,19.18,7022
+Olszanica,Poland,50.1,19.83,7348
+Nieborowa,Poland,52.06,20.08,7461
+Bronocice,Poland,50.3333,20.35,5800
+Sarnowo,Poland,54.1333,20.65,6363
+Cmielów,Poland,51.1667,22.5833,5517
+NoWodWorce I,Poland,53.33,23.42,6853
+Tumba or Veluska,Republic of Macedon,41.9,21.36,7788
+Anza,Republic of Macedon,41.7,22.0,8327
+Vrsnik-Tarinci,Republic of Macedon,41.75,22.15,7787
+Zorlentu Mare,Romania,45.31,21.81,6908
+Topolnita 2b,Romania,41.45,21.82,6998
+Valea-R?ii,Romania,45.08,24.2,7387
+Tirpe?ti,Romania,47.17,26.33,7133
+Trestiana,Romania,46.09,27.47,7539
+Hamangia-Baia 1,Romania,44.7,28.66,6682
+Horne Lefantovce,Slovakia,48.41,18.16,6580
+Sturovo,Slovakia,47.8,18.73,7146
+Domica Cave,Slovakia,48.48,20.48,6949
+"Kecovo, Domica-Höhle",Solvakia,48.5,20.4833,6949
+Skateholm,Sweden,55.38,13.48,6297
+Vallon-des-Vaux,Switzerland,46.78,6.78,5948
+Auvernier,Switzerland,46.9667,6.8666,5888
+Delley-Portalban II,Switzerland,46.92,6.95,7703
+Twann,Switzerland,47.1,7.15,5972
+Planta,Switzerland,46.23,7.36,7405
+"Arlesheim, Birseck-Erm",Switzerland,47.48,7.62,7278
+Portalban 2,Switzerland,47.93,7.96,7703
+Egolzwil 4,Switzerland,47.18,8.01,5902
+Schenkon,Switzerland,47.16,8.13,5743
+Hünenberg-Chämleten,Switzerland,47.1667,8.4167,6702
+Zurich,Switzerland,47.36,8.58,5875
+Feldmeilen-Vorderfeld,Switzerland,47.2833,8.6167,6189
+Greifensee-Storen/Wild,Switzerland,47.36,8.68,5926
+"Thayngen, Weier",Switzerland,47.73,8.7,5990
+Feldbach,Switzerland,47.23,8.78,5904
+Phyn,Switzerland,47.58,8.93,5780
+Bulgarchevo 4,Thrace,42.18,23.0,6979
+Hoca Cesme,Turkey,40.7,26.1167,8422
+Apatin,Yugoslavia,45.66,18.98,7932
+Pristina,Yugoslavia,42.65,21.15,7167
+Porodin,Yugoslavia,40.88,21.48,8059
+Magareci Mlin-Apatin,Serbia,45.8,18.97,7834
+Donja Branjevina,Serbia,45.46,19.15,7890
+Kissonerga-Mylouthkia,Cyprus,34.825,32.42,10494
+Kritou-Marottou,Cyprus,34.9292,32.5625,9577
+Parekklisha-Shillourokambos,Cyprus,34.7458,33.1583,10481
+Kalavasos-Tenta,Cyprus,34.75,33.3,8870
+Khirokitia/Shillourokambos,Cyprus,34.8,33.35,8788
+Dhali-Agridhi,Cyprus,35.03,33.43,8839
+Cape - Andreas-Kastros,Cyprus,35.7,34.5833,8636
+Argissa PPN,Greece,39.63,22.47,8938
+Knossos,Greece,35.51,25.16,8946
+Margineda Cave,Andora,42.4667,1.5,7543
+Almonda Cave,Portugal,39.5,-8.6167,7360
+Pena d'Agua,Portugal,39.4833,-8.5333,7629
+Caldeirao,Portugal,39.649,-8.416,7243
+Chaves Cave,Portugal,41.7333,-7.4667,7624
+Cueva Chica de Santiag,Spain,38.95,-6.91,7042
+La Falguera,Spain,43.1167,-6.2167,7412
+Cueva del Nacimiento,Spain,38.08,-2.3,7637
+Coveta de l'Or,Spain,38.7,-0.47,7358
+Cendres Cave,Spain,38.7333,0.1,7585
+Cueva de Chaves,Spain,42.36,0.21,7624
+Frare Cave,Spain,41.63,2.0333,7338
+La Draga,Spain,41.8667,2.1167,7338
+Shomu,Azerbijan,41.3228,45.265,8297
+Arukhlo 1,Georgia,41.4669,44.6944,7937
+Chagylly,Turkmenistan,37.4426,59.5134,7821
+Ghar-I-Mar,Turkmenistan,36.08,66.75,7942
+Jeitun,Turkmenistan,38.1,58.22,8082
+Shomu Tepe,Turkmenistan,41.12,45.45,8293
+Togolok,Turkmenistan,38.12,57.95,8140
+Tutkaul,Turkmenistan,38.33,69.22,7908

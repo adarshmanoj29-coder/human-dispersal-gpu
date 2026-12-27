@@ -1,4 +1,7 @@
 numpy
+scipy
+pandas
+xlrd
 matplotlib
 pillow
 pytest

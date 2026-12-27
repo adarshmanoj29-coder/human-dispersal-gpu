@@ -1,0 +1,28 @@
+{
+  "simulations": 80,
+  "sites": 728,
+  "best": {
+    "origin": "Ali Kosh",
+    "sea": 40.0,
+    "D": 6.0,
+    "start_years_ago": 10825,
+    "error": 772
+  },
+  "best_per_origin": {
+    "Abu Hureyra": 782,
+    "Jericho": 809,
+    "Cayonu": 811,
+    "Catal Hoyuk": 893,
+    "Ali Kosh": 772
+  },
+  "straight_line_error": 829,
+  "hidden_regions": {
+    "simulation": 797,
+    "straight_line": 865,
+    "gain_95_percent": [
+      14,
+      135
+    ]
+  },
+  "neighbour_scatter": 620
+}
